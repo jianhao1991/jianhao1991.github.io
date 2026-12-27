@@ -5,7 +5,7 @@ title: Curriculum Vitae
 description: 
 nav: true
 nav_order: 2
-cv_pdf: Jianhao_CV_short_Nov2026.pdf
+cv_pdf: Jianhao_CV_short_Dec2026.pdf
 toc:
   sidebar: left
 ---
@@ -35,6 +35,7 @@ toc:
   Magna cum laude
 
 ## Honors & Awards
+- CIRES Cash-in-a-Flash Award ($1,000), 2026
 - NOAA Boulder Outreach Gold Star Award, 2025
 - Reflective Fellowship, Reflective Inc., 2025  
 - National Research Council Research Associateship Fellowship, 2020  
